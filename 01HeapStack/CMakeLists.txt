@@ -15,6 +15,8 @@ qt_standard_project_setup()
 
 set(PROJECT_SOURCES
     main.cpp
+    house.h
+    house.cpp
 )
 
 qt_add_executable(${PROJECT_NAME} ${PROJECT_SOURCES})
